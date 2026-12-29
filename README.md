@@ -1,11 +1,10 @@
 ## Hi, I'm Mo 👋
 
-I build things for people who live in their terminal —
-Neovim and org-mode plugins, and lately tooling for the age of AI coding agents.
+Neovim, org-mode, and OpenTab: where your coding agents spent their tokens, time, and money.
 
 ### AI Coding Tools
 
-- **[opentab](https://github.com/hamidi-dev/opentab)**: browse your AI coding spend in the terminal and web browser. OpenCode, Claude Code, Codex & more.
+- **[opentab](https://github.com/hamidi-dev/opentab)**: explore what your coding agents did and what it cost, in the terminal or browser. Claude Code, Codex, OpenCode & more.
 - **[herdr-opentab](https://github.com/hamidi-dev/herdr-opentab)**: live per-agent AI spend in the Herdr sidebar, powered by OpenTab.
 - **[opencode-cachebell](https://github.com/hamidi-dev/opencode-cachebell)**: sound and desktop reminders before your estimated OpenCode prompt-cache window ends.
 
