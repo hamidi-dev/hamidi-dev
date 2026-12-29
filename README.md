@@ -6,7 +6,7 @@ Neovim, org-mode, and OpenTab: where your coding agents spent their tokens, time
 
 - **[opentab](https://github.com/hamidi-dev/opentab)**: explore what your coding agents did and what it cost, in the terminal or browser. Claude Code, Codex, OpenCode & more.
 - **[herdr-opentab](https://github.com/hamidi-dev/herdr-opentab)**: live per-agent AI spend in the Herdr sidebar, powered by OpenTab.
-- **[opencode-cachebell](https://github.com/hamidi-dev/opencode-cachebell)**: sound and desktop reminders before your estimated OpenCode prompt-cache window ends.
+- **[opencode-cachebell](https://github.com/hamidi-dev/opencode-cachebell)**: get a sound and desktop reminder before your OpenCode prompt cache expires, or keep it warm while you're away.
 
 ### Neovim & org-mode
 
